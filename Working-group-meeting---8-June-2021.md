@@ -9,3 +9,6 @@ Other points that were raised:
 * The notation of the co-ordinates being used should be defined.
 * The projection format should also be included in the meta data.
 
+2. When handling multiple ids, the life time of an id was brought up and what it represents at a given time. Also the inclusion of the farmers own id.
+
+3. For the next session we would like to look into defining attributes for holdings and sites as defined by the INSPIRE specification.
