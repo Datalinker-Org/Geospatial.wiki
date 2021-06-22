@@ -8,3 +8,5 @@ Key points:
 There was also some discussion regarding who the owner is, who has rights over the data and its modification.
 
 A list of possible attributes were added to issue #7. 
+
+Assigned homework for the next meeting was to take a look at the attributes for a site in issue #8 and add any more attributes that may be relevant.
