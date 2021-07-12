@@ -1,0 +1,5 @@
+Participants in the working group that created these specifications meet periodically through online meetings. The minutes (or really short notes) from these meetings are linked below.
+* [[29 June 2021 | Working-group-meeting-29-June-2021]]
+* [[22 June 2021 | Working-group-meeting-22-June-2021]]
+* [[15 June 2021 | Working-group-meeting-15-June-2021]]
+* [[8 June 2021 | Working-group-meeting---8-June-2021]]
