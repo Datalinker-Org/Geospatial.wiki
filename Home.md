@@ -16,7 +16,7 @@ There are several ways that you can use these specifications to share agricultur
 
 ## Understand the specifications
 There are some useful pages to help you understand the specifications:
-* Resources and other data types
+* [[Resources and other data types | Resources-and-types ]]
 * Embedding resources into GeoJSON features
 * Well-known identifiers
 
