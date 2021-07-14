@@ -9,6 +9,7 @@ The agenda for this meeting:
 https://github.com/Datalinker-Org/Geospatial/tree/master/resources
 
 https://github.com/Datalinker-Org/Geospatial/tree/master/types
+
 3. We asked if there were any other items that were missing. Aome areas mentioned were points of interest, tree areas and other layers.
 4. We reviewed the timeline for the project and suggested a half day workshop for those wanting to implement in the next few months. There was general agreement on this.
 5. It was also suggested that we have people who will be doing an implementation to share a bio so parties can be paired up to share similar data.
