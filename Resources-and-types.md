@@ -1,5 +1,8 @@
 The agricultural geospatial data repository defines a set of resources and supporting data types in JSON that you can use in your projects.
 
+## Entity Diagram
+![Entity diagram of geospatial objects](https://github.com/Datalinker-Org/Geospatial/blob/master/wiki-content/GeoSpatialEntities.svg)
+
 ## Resources
 You can embed these resources into GeoJSON features, or deal with them as resources accessed through APIs or other protocols.
 | Resource Name | Intended use |
