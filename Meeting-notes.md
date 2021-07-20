@@ -3,4 +3,5 @@ Participants in the working group that created these specifications meet periodi
 * [[22 June 2021 | Working-group-meeting-22-June-2021]]
 * [[15 June 2021 | Working-group-meeting-15-June-2021]]
 * [[8 June 2021 | Working-group-meeting---8-June-2021]]
-https://github.com/Datalinker-Org/Geospatial/wiki/Working-group-meeting-13-July-2021
+* [[13 July 2021 | Working-group-meeting-13-July-2021]]
+
