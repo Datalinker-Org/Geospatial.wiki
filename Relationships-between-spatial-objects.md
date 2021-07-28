@@ -19,3 +19,5 @@ Each spatial entity derived from the base **ResourceType** class has a set of _L
 Spatial entities may also have relationships with non-spatial entities. For instance, an operating farm (holding) may be associated with the business that runs that farm (an Organization) or even the principle contact person (a Person) or official contact point (ContactPoint).
 
 Our specification does not define these entities, but instead relies on the entity definitions provided by [schema.org](https://schema.org). Schema.org defines data models for many common entities, such as [Organization](https://schema.org/Organization), [Person](https://schema.org/Person), and [ContactPoint](https://schema.org/ContactPoint).
+
+At the time of writing, schema.org does not provide a JSON-Schema version of its entities, but [charlestati](https://github.com/charlestati/schema-org-json-schemas) has created a generator and a set of schemas that you can use. There is a [Datalinker-Org fork of this repository](https://github.com/Datalinker-Org/schema-org-json-schemas) that you can use.
