@@ -1,5 +1,7 @@
 These specifications recognise that there are many different types of spatial data in agriculture. Some entities are related spatially, while others are related in other ways. Our specifications define a number of different entities that may be spatially linked, but not "contained".
 
+## Spatial Relationships
+
 For instance, a local council rating unit (often called a "property") may "contain" or "be built up from" individual land titles.
 However, an operating farm unit (a "holding") may spatially overlay a "property", but may also lease land from adjoining properties, or exclude land leased to a neighbour. It may also overlay reserve land or paper roads that are not part of the "property".
 
@@ -9,4 +11,11 @@ Cultivated land, permanent crops, and managed livestock areas ("plots", which re
 
 The figure below shows how spatial features may occupy similar spatial area while not being completely related.
 ![Illustration of spatial layers](https://github.com/Datalinker-Org/Geospatial/blob/master/wiki-content/SpatialDataExplanation.png)
-Thanks to Sam Ragnarsson for the base diagram.
+_Thanks to Sam Ragnarsson for the base diagram._
+
+Each spatial entity derived from the base **ResourceType** class has a set of _Links_, which can be used to link to other related objects.
+
+## Non-spatial Relationships
+Spatial entities may also have relationships with non-spatial entities. For instance, an operating farm (holding) may be associated with the business that runs that farm (an Organization) or even the principle contact person (a Person) or official contact point (ContactPoint).
+
+Our specification does not define these entities, but instead relies on the entity definitions provided by [schema.org](https://schema.org). Schema.org defines data models for many common entities, such as [Organization](https://schema.org/Organization), [Person](https://schema.org/Person), and [ContactPoint](https://schema.org/ContactPoint).
