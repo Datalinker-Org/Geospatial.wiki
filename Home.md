@@ -19,5 +19,5 @@ There are some useful pages to help you understand the specifications:
 * [[Relationships between spatial objects | Relationships-between-spatial-objects ]]
 * [[Resources and other data types | Resources-and-types ]]
 * [[Embedding resources into GeoJSON features]]
-* Well-known identifiers
+* [[Identifier schemes and Well-known identifiers]]
 
