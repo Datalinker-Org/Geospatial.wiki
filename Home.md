@@ -18,6 +18,6 @@ There are several ways that you can use these specifications to share agricultur
 There are some useful pages to help you understand the specifications:
 * [[Relationships between spatial objects | Relationships-between-spatial-objects ]]
 * [[Resources and other data types | Resources-and-types ]]
-* Embedding resources into GeoJSON features
+* [[Embedding resources into GeoJSON features]]
 * Well-known identifiers
 
