@@ -12,7 +12,7 @@ This is an open-source project published under the [Apache 2.0 Licence](https://
 There are several ways that you can use these specifications to share agricultural data:
 * Use the [JSON Resources](https://github.com/Datalinker-Org/Geospatial/tree/master/resources) in your applications. You might use these to pass data through a range of APIs and protocols, including non-HTTP protocols.
 * Implement JSON REST APIs that deal with the JSON Resources as non-spatial attributes. We provide some [OpenAPI URL schemes](https://github.com/Datalinker-Org/Geospatial/tree/master/url-schemes) that you might use to generate your implementations, or to create clients that access other people’s implementations.
-* Implement or use GeoJSON APIs that embed the JSON Resources as properties within [RFC-7946 GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) features.
+* Implement or use GeoJSON APIs that embed the JSON Resources as properties within [RFC-7946 GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) features. This approach will also be compliant with [Open Geospatial Consortium OGC API Core (Features)](https://github.com/opengeospatial/ogcapi-features).
 
 ## Understand the specifications
 There are some useful pages to help you understand the specifications:
