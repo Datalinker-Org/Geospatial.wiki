@@ -7,6 +7,7 @@
 6. Volunteers / jobs
 7. Finish
 
+### Tasks completed
 We started with a welcome from Andrew and introductions of all the participants.
 We used a Miro board to scope out what we were wanting to achieve in this group. Areas of interest were captured on sticky notes on the Miro board. They were then grouped into common themes: 
 * spatial features, 
@@ -22,3 +23,4 @@ You will need to create a free account in Miro to access the board.
 
 ### Using this repo
 The menu items where you will find everything are Code, Issues and Wiki. 
+You will need an account (free) to contribute.
