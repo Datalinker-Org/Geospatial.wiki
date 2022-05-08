@@ -57,6 +57,8 @@ Cross overs and snapping is likely something that a system will need to apply QA
 ### Homework for the participants:
 2.	A request for those of you who have some background experience using JSON, there is a pull request, Restructure hierarchy and introduced PlotZoneResource #28. We would like you to review the commits. Let us know so you can be named as a reviewer.
 
+[Pull Request #28](https://github.com/Datalinker-Org/Geospatial/pull/28)
+
 3.	At the next meeting we will pick up the discussion about observations and event that have been recorded against spatial entities. What things have occurred to the spatial feature for example fertiliser application, spray record, observation of a species etc.
 There is a useful data model for doing this called the ADAPT common object model. Please take a look using the link to see if this model is useful for representing observations and events that are used in your business.
 
