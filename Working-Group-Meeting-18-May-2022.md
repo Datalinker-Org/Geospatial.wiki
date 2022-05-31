@@ -1,4 +1,3 @@
-# Working Group Meeting 18 May 2022
 * In attendance: Andrew Cooke, Gordon Morris, Jason Hale, Megan Wyllie, Roger Wanless, Willis Ritchie
 * Apologies: Scott W, Andrew O, Neil G
 
