@@ -41,7 +41,7 @@ In the class diagram we are referring to the work item operation type being used
 We would like feedback on capturing variable rates which is not well specified in the AgGateway specs.  In one of the example files we received there were a set of operations which each had a geometry.  We interpreted that there was also a set of values that don’t follow the GeoJSON standard but were essentially a pair of points and a rate that was applied between those two points.  Is there a better way to represent this data?
 
 ## Tasks for participants
-Feedback on how your own data will fit into this model, what is missing? 
+Feedback on how your own data will fit into this model, what is missing? Add any suggestions or comments to [Issue #41](https://github.com/Datalinker-Org/Geospatial/issues/41) 
 
 Feedback on [Issue #36](https://github.com/Datalinker-Org/Geospatial/issues/36) and [Issue #37](https://github.com/Datalinker-Org/Geospatial/issues/37).
 
