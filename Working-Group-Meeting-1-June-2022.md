@@ -48,7 +48,7 @@ Feedback on [Issue #36](https://github.com/Datalinker-Org/Geospatial/issues/36) 
 ### Next steps
 We will skip the meeting planned for 14 June and add on another meeting in 4 weeks time.
 
-We would also like to plan a get together. We will circulate a poll to get some response on people’s preferences on meeting up.
+We would like to plan a get together. We will circulate a poll to get some response on people’s preferences on meeting up.
 
 We may also plan something for Fielddays.
 
