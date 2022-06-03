@@ -1,4 +1,5 @@
 Participants in the working group that created these specifications meet periodically through online meetings. The minutes (or really short notes) from these meetings are linked below.
+* [[1 June 2022 | Working-Group-Meeting-1-June-2022]]
 * [[18 May 2022 | Working-Group-Meeting-18-May-2022]]
 * [[04 May 2022 | Working-Group-Meeting-4-May-2022]]
 * [[27 Apr 2022 | Working-Group-Meeting-27-April-2022]]
