@@ -22,6 +22,8 @@ We started with a recap of the last meeting, referring to issues [#39](https://g
 
 All of the ideas discussed were added as notes to the diagram.
 
+[Geospatial Operations Diagram](https://github.com/Datalinker-Org/Geospatial/blob/master/wiki-content/Geospatial%20Field%20Operations%202022-07-05-Feedback%20from%20Geospatial%20Group.png)
+
 This was our last scheduled meeting in the series. We want to keep the conversation moving forward so would like people to be referring to GitHub and make continue to make contributions.
 
 We mentioned the APIs that Rezare is working on for integration of data and if anyone is interested in testing out some integrations (even if it is not long term) to contact Andrew.
