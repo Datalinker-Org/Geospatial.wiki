@@ -14,6 +14,8 @@ There are several ways that you can use these specifications to share agricultur
 * Implement JSON REST APIs that deal with the JSON Resources as non-spatial attributes. We provide some [OpenAPI URL schemes](https://github.com/Datalinker-Org/Geospatial/tree/master/url-schemes) that you might use to generate your implementations, or to create clients that access other people’s implementations.
 * Implement or use GeoJSON APIs that embed the JSON Resources as properties within [RFC-7946 GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) features. This approach will also be compliant with [Open Geospatial Consortium OGC API Core (Features)](https://github.com/opengeospatial/ogcapi-features).
 
+These specifications use OpenAPI v3.1.  The JSON schema version used is 2020-12. 
+
 ## Understand the specifications
 There are some useful pages to help you understand the specifications:
 * [[Relationships between spatial objects | Relationships-between-spatial-objects ]]
